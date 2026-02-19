@@ -19,5 +19,5 @@ public class Main {
         }
     //nega fordan tashqariga yozmading
     }
-}
+} ///sen o`zgartirganingni pull qilmasdan chaqiryapman nima bo`larkin deb
 
