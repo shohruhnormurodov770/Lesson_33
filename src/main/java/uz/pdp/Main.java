@@ -15,7 +15,9 @@ public class Main {
             int lastnumer = a%10;
             summ = summ*10+lastnumer;
             System.out.println(summ);
+    
         }
+    //nega fordan tashqariga yozmading
     }
 }
 
